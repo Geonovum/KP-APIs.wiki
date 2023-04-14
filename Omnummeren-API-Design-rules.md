@@ -24,3 +24,6 @@
 * [API-57](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
 
 # Wordt:
+## 2.1.1 List of functional rules
+* [Core:HTTP-Safety](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
+
