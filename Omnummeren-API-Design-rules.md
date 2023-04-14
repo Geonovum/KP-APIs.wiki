@@ -21,4 +21,4 @@
 * [/core/no-trailing-slash](https://logius-standaarden.github.io/API-Design-Rules/#api-48): Leave off trailing slashes from URIs.
 * [/core/publish-openapi](https://logius-standaarden.github.io/API-Design-Rules/#api-51): Publish OAS document at a standard location in JSON-format.
 * [/core/semver](https://logius-standaarden.github.io/API-Design-Rules/#api-56): Adhere to the Semantic Versioning model when releasing API changes.
-* [core/version-header](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
+* [/core/version-header](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
