@@ -2,12 +2,12 @@
 
 ## 2.1.1 List of functional rules
 * [/core/http-safety](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
-* [API-02](https://logius-standaarden.github.io/API-Design-Rules/#api-02): Do not maintain session state on the server.
-* [API-04](https://logius-standaarden.github.io/API-Design-Rules/#api-04): Define interfaces in Dutch unless there is an official English glossary available.
-* [API-05](https://logius-standaarden.github.io/API-Design-Rules/#api-05): Use nouns to name resources.
-* [API-06](https://logius-standaarden.github.io/API-Design-Rules/#api-06): Use nested URIs for child resources.
-* [API-10](https://logius-standaarden.github.io/API-Design-Rules/#api-10): Model resource operations as a sub-resource or dedicated resource.
-* [API-17](https://logius-standaarden.github.io/API-Design-Rules/#api-17): Publish documentation in Dutch unless there is existing documentation in English.
+* [/core/stateless](https://logius-standaarden.github.io/API-Design-Rules/#api-02): Do not maintain session state on the server.
+* [/core/interface-language](https://logius-standaarden.github.io/API-Design-Rules/#api-04): Define interfaces in Dutch unless there is an official English glossary available.
+* [/core/use-nouns](https://logius-standaarden.github.io/API-Design-Rules/#api-05): Use nouns to name resources.
+* [/core/nested-child](https://logius-standaarden.github.io/API-Design-Rules/#api-06): Use nested URIs for child resources.
+* [/core/operations](https://logius-standaarden.github.io/API-Design-Rules/#api-10): Model resource operations as a sub-resource or dedicated resource.
+* [/core/documentation-language](https://logius-standaarden.github.io/API-Design-Rules/#api-17): Publish documentation in Dutch unless there is existing documentation in English.
 * [API-18](https://logius-standaarden.github.io/API-Design-Rules/#api-18): Include a deprecation schedule when publishing API changes.
 * [API-19](https://logius-standaarden.github.io/API-Design-Rules/#api-19): Schedule a fixed transition period for a new major API version.
 * [API-53](https://logius-standaarden.github.io/API-Design-Rules/#api-53): Hide irrelevant implementation details.
