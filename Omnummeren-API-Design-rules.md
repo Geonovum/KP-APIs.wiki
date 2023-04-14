@@ -4,15 +4,15 @@
 * [/core/http-safety](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
 * [/core/stateless](https://logius-standaarden.github.io/API-Design-Rules/#api-02): Do not maintain session state on the server.
 * [/core/interface-language](https://logius-standaarden.github.io/API-Design-Rules/#api-04): Define interfaces in Dutch unless there is an official English glossary available.
-* [/core/use-nouns](https://logius-standaarden.github.io/API-Design-Rules/#api-05): Use nouns to name resources.
+* [/core/naming-resources](https://logius-standaarden.github.io/API-Design-Rules/#api-05): Use nouns to name resources.
 * [/core/nested-child](https://logius-standaarden.github.io/API-Design-Rules/#api-06): Use nested URIs for child resources.
-* [/core/operations](https://logius-standaarden.github.io/API-Design-Rules/#api-10): Model resource operations as a sub-resource or dedicated resource.
-* [/core/documentation-language](https://logius-standaarden.github.io/API-Design-Rules/#api-17): Publish documentation in Dutch unless there is existing documentation in English.
-* [API-18](https://logius-standaarden.github.io/API-Design-Rules/#api-18): Include a deprecation schedule when publishing API changes.
-* [API-19](https://logius-standaarden.github.io/API-Design-Rules/#api-19): Schedule a fixed transition period for a new major API version.
-* [API-53](https://logius-standaarden.github.io/API-Design-Rules/#api-53): Hide irrelevant implementation details.
-* [API-54](https://logius-standaarden.github.io/API-Design-Rules/#api-54): Use plural nouns to name collection resources.
-* [API-55](https://logius-standaarden.github.io/API-Design-Rules/#api-55): Publish a changelog for API changes between versions.
+* [/core/resource-operations](https://logius-standaarden.github.io/API-Design-Rules/#api-10): Model resource operations as a sub-resource or dedicated resource.
+* [/core/doc-language](https://logius-standaarden.github.io/API-Design-Rules/#api-17): Publish documentation in Dutch unless there is existing documentation in English.
+* [/core/deprecation-schedule](https://logius-standaarden.github.io/API-Design-Rules/#api-18): Include a deprecation schedule when publishing API changes.
+* [/core/transition-period](https://logius-standaarden.github.io/API-Design-Rules/#api-19): Schedule a fixed transition period for a new major API version.
+* [/core/hide-implementation](https://logius-standaarden.github.io/API-Design-Rules/#api-53): Hide irrelevant implementation details.
+* [/core/naming-collections](https://logius-standaarden.github.io/API-Design-Rules/#api-54): Use plural nouns to name collection resources.
+* [/core/changelog](https://logius-standaarden.github.io/API-Design-Rules/#api-55): Publish a changelog for API changes between versions.
 
 ## 2.1.2 List of technical rules
 * [API-03](https://logius-standaarden.github.io/API-Design-Rules/#api-03): Only apply standard HTTP methods.
