@@ -15,10 +15,10 @@
 * [/core/changelog](https://logius-standaarden.github.io/API-Design-Rules/#api-55): Publish a changelog for API changes between versions.
 
 ## 2.1.2 List of technical rules
-* [API-03](https://logius-standaarden.github.io/API-Design-Rules/#api-03): Only apply standard HTTP methods.
-* [API-16](https://logius-standaarden.github.io/API-Design-Rules/#api-16): Use OpenAPI Specification for documentation.
-* [API-20](https://logius-standaarden.github.io/API-Design-Rules/#api-20): Include the major version number in the URI.
-* [API-48](https://logius-standaarden.github.io/API-Design-Rules/#api-48): Leave off trailing slashes from URIs.
-* [API-51](https://logius-standaarden.github.io/API-Design-Rules/#api-51): Publish OAS document at a standard location in JSON-format.
-* [API-56](https://logius-standaarden.github.io/API-Design-Rules/#api-56): Adhere to the Semantic Versioning model when releasing API changes.
-* [API-57](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
+* [/core/http-methods](https://logius-standaarden.github.io/API-Design-Rules/#api-03): Only apply standard HTTP methods.
+* [/core/doc-openapi](https://logius-standaarden.github.io/API-Design-Rules/#api-16): Use OpenAPI Specification for documentation.
+* [/core/uri-version](https://logius-standaarden.github.io/API-Design-Rules/#api-20): Include the major version number in the URI.
+* [/core/no-trailing-slash](https://logius-standaarden.github.io/API-Design-Rules/#api-48): Leave off trailing slashes from URIs.
+* [/core/publish-openapi](https://logius-standaarden.github.io/API-Design-Rules/#api-51): Publish OAS document at a standard location in JSON-format.
+* [/core/semver](https://logius-standaarden.github.io/API-Design-Rules/#api-56): Adhere to the Semantic Versioning model when releasing API changes.
+* [core/version-header](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
