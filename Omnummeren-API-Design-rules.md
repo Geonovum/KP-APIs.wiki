@@ -29,3 +29,12 @@ Geo Module voorbeeld:
 *[/geo/geometric-context](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/geospatial/request-response.md#geometric-context): Place results of a global spatial query in the relevant geometric context
 *
 
+## Hypermedia
+* /hypermedia/absolute-uris API-70: Provide absolute URIs for hyperlinks
+* /hypermedia/support-hal API-71: Support the HAL media type for every GET response
+* /hypermedia/link-href API-72: Provide at least an href attribute for every link object
+* /hypermedia/self-link API-73: Provide self-referencing links for all resources
+* /hypermedia/nav-get API-74: Provide navigational links pointing to GET operations only
+* /hypermedia/nav-functional API-75: Only provide navigational links when there is a clear functional goal
+* /hypermedia/external-links API-76: Treat external links as regular resource attributes
+
