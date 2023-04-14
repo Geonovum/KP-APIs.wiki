@@ -1,7 +1,7 @@
 # was:
 
 ## 2.1.1 List of functional rules
-* [API-01](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
+* [/core/http-safety](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
 * [API-02](https://logius-standaarden.github.io/API-Design-Rules/#api-02): Do not maintain session state on the server.
 * [API-04](https://logius-standaarden.github.io/API-Design-Rules/#api-04): Define interfaces in Dutch unless there is an official English glossary available.
 * [API-05](https://logius-standaarden.github.io/API-Design-Rules/#api-05): Use nouns to name resources.
@@ -22,8 +22,3 @@
 * [API-51](https://logius-standaarden.github.io/API-Design-Rules/#api-51): Publish OAS document at a standard location in JSON-format.
 * [API-56](https://logius-standaarden.github.io/API-Design-Rules/#api-56): Adhere to the Semantic Versioning model when releasing API changes.
 * [API-57](https://logius-standaarden.github.io/API-Design-Rules/#api-57): Return the full version number in a response header.
-
-# Wordt:
-## 2.1.1 List of functional rules
-* [Core:HTTP-Safety](https://logius-standaarden.github.io/API-Design-Rules/#api-01): Adhere to HTTP safety and idempotency semantics for operations.
-
