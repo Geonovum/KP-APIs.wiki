@@ -25,6 +25,7 @@
 
 
 
-Geo Module voorbeeld:
+Geo Module voorbeeld:  
 *[/geo/geometric-context](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/geospatial/request-response.md#geometric-context): Place results of a global spatial query in the relevant geometric context
+*
 
