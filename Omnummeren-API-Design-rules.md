@@ -39,10 +39,10 @@ Geo Module voorbeeld:
 * [/hypermedia/external-links](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/external-links) (API-76): Treat external links as regular resource attributes
 
 ## Naming conventions
-* /naming/path-case API-59: Use spinal-case for path segments
-* /naming/path-diacritics API-60: Normalize characters with diacritics to their base characters for path segments
-* /naming/path-symbols API-67: Omit symbols and punctuation marks other than hyphens from path segments
-* /naming/api-resource API-61: Do not explicitly indicate that a resource is an API
-* /naming/file-extensions API-62: Do not use file extensions in path segments
-* /naming/abbreviations API-63: Do not use nonstandard abbreviations as resource names
-* /naming/query-keys API-69: Use lowerCamelCase for query parameter keys
+* [/naming/path-case](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/path-case) (API-59): Use spinal-case for path segments
+* [/naming/path-diacritics](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/path-diacritics) (API-60): Normalize characters with diacritics to their base characters for path segments
+* [/naming/path-symbols](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/path-symbols) (API-67): Omit symbols and punctuation marks other than hyphens from path segments
+* [/naming/api-resource](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/api-resource) (API-61): Do not explicitly indicate that a resource is an API
+* [/naming/file-extensions](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/file-extensions) (API-62): Do not use file extensions in path segments
+* [/naming/abbreviations](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/abbreviations) (API-63): Do not use nonstandard abbreviations as resource names
+* [/naming/query-keys](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-naming-conventions.md#/naming/query-keys) (API-69): Use lowerCamelCase for query parameter keys
