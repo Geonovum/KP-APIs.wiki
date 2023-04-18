@@ -30,13 +30,13 @@ Geo Module voorbeeld:
 *
 
 ## Hypermedia
-* /hypermedia/absolute-uris API-70: Provide absolute URIs for hyperlinks
-* /hypermedia/support-hal API-71: Support the HAL media type for every GET response
-* /hypermedia/link-href API-72: Provide at least an href attribute for every link object
-* /hypermedia/self-link API-73: Provide self-referencing links for all resources
-* /hypermedia/nav-get API-74: Provide navigational links pointing to GET operations only
-* /hypermedia/nav-functional API-75: Only provide navigational links when there is a clear functional goal
-* /hypermedia/external-links API-76: Treat external links as regular resource attributes
+* [/hypermedia/absolute-uris](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/absolute-uris) (API-70): Provide absolute URIs for hyperlinks
+* [/hypermedia/support-hal](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/support-hal) (API-71): Support the HAL media type for every GET response
+* [/hypermedia/link-href](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/link-href) (API-72): Provide at least an href attribute for every link object
+* [/hypermedia/self-link](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/self-link) (API-72) (API-73): Provide self-referencing links for all resources
+* [/hypermedia/nav-get](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/nav-get) (API-72) (API-74): Provide navigational links pointing to GET operations only
+* [/hypermedia/nav-functional](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/nav-functional) (API-72) (API-75): Only provide navigational links when there is a clear functional goal
+* [/hypermedia/external-links](https://github.com/Geonovum/KP-APIs/blob/master/API-strategie-modules/_extensions_legacy/ext-hypermedia.md#/hypermedia/external-links) (API-76): Treat external links as regular resource attributes
 
 ## Naming conventions
 * /naming/path-case API-59: Use spinal-case for path segments
