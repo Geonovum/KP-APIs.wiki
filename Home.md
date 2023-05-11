@@ -1,12 +1,14 @@
+# Kennisplatform API's
+
 Geonovum is samen met Bureau Forum Standaardisatie, Kamer van Koophandel, VNG Realisatie, Logius en het Kadaster het Kennisplatform API's gestart. Gezien de ontwikkeling naar een digitale samenleving waar veel digitale diensten eenvoudig met elkaar moeten kunnen samenwerken, geloven wij dat de Nederlandse overheid baat heeft bij een Kennisplatform API’s, waarin we gezamenlijk kijken naar strategische en tactische vraagstukken rond het ontwikkelen van API’s door de overheid en gebruik van deze APIs buiten en binnen de overheid.
 
-[Wat is een API?](https://www.geonovum.nl/node/250#Watis)
-[Waarom een kennisplatform?](https://www.geonovum.nl/node/250#kennisplatform)
-[Masterclasses](https://www.geonovum.nl/themas/kennisplatform-apis#Masterclasses)
-[API Strategie](https://www.geonovum.nl/node/250#APIStrategie)
-[Pas toe leg uit](https://www.geonovum.nl/node/250#PTLU)
-[Werkgroepen](https://www.geonovum.nl/node/250#werkgroepen)
-[Meedoen?](https://www.geonovum.nl/node/250#Meedoen)
+* [Wat is een API?](https://www.geonovum.nl/node/250#Watis)
+* [Waarom een kennisplatform?](https://www.geonovum.nl/node/250#kennisplatform)
+* [Masterclasses](https://www.geonovum.nl/themas/kennisplatform-apis#Masterclasses)
+* [API Strategie](https://www.geonovum.nl/node/250#APIStrategie)
+* [Pas toe leg uit](https://www.geonovum.nl/node/250#PTLU)
+* [Werkgroepen](https://www.geonovum.nl/node/250#werkgroepen)
+* [Meedoen?](https://www.geonovum.nl/node/250#Meedoen)
 
 > Copy of the readme:
 # Readme KP-APIs
